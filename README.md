@@ -180,7 +180,7 @@ Email Me 👈 [reetisri112@gmail.com](mailto:reetisri112@gmail.com) For Collabor
 <h4>💡 Daily Developer Quote</h4>
 
 <!--START_SECTION:quote-->
-<blockquote align="center"><b>"Ruby is rubbish. PHP is pathology. Python is pertness. Java is job security."</b><br/>— <i>Unknown</i></blockquote>
+<blockquote align="center"><b>"Knowledge is power."</b><br/>— <i>Francis Bacon</i></blockquote>
 <!--END_SECTION:quote-->
 
 <details>
